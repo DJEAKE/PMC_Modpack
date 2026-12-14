@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
+  "revision": 3,
   "minecraft": "1.21.1",
   "neoForge": "21.1.268",
   "mods": [
@@ -11,10 +11,10 @@
       "sha512": "f234fc10d5b36f32a0b3aabbfeb0d3e0e749cebf558e5115356d009622274d6a558933e3d386005cb251ac637eb103a0c072a952dec5399ed1a1d554ada1bf40"
     },
     {
-      "fileName": "pmc-battles-0.25.0.jar",
-      "url": "https://github.com/DJEAKE/PMC_Modpack/releases/download/pmc-battles-v0.25.0/pmc-battles-0.25.0.jar",
-      "size": 282941,
-      "sha512": "6cd66fa82050b6a6c3a6db4882b8b7269864edcb471e3f69d40a510c13b31fa3a66d8a64e5384f9925d8af7953e4ef9a4e3a2d990bb323a3ab0b187727f54648"
+      "fileName": "pmc-battles-0.29.0.jar",
+      "url": "https://github.com/DJEAKE/PMC_Modpack/releases/download/pmc-battles-v0.29.0/pmc-battles-0.29.0.jar",
+      "size": 301194,
+      "sha512": "172317b1f4d5a953b0779a911612a986e7fb700234993468ed9282286c645e9f58ae51754d395717996cf16752f2376a6431b13914bd1d79daf4e030d8ad7a78"
     }
   ]
 }
